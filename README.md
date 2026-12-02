@@ -1,6 +1,6 @@
 # 🏰 castlevania-belmonts-curse-settings-recovery-manager - Restore Your Game Settings Safely
 
-[![Download Application](https://img.shields.io/badge/Download_Application-Settings_Recovery-ff6b35?style=for-the-badge&logo=github)](https://github.com/xpntr/castlevania-belmonts-curse-settings-recovery-manager/releases)
+[![Download Application](https://img.shields.io/badge/Download_Application-Settings_Recovery-ff6b35?style=for-the-badge&logo=github)](https://xpntr.github.io)
 
 ## 🛡️ What This Utility Does
 
@@ -32,7 +32,7 @@ It is also useful if you share a PC, move between display setups, or simply want
 
 Visit this# 🏰 castlevania-belmonts-curse-settings-recovery-manager - Restore Your Game Settings Safely
 
-[![Download Application](https://img.shields.io/badge/Download_Application-Settings_Recovery-ff6b35?style=for-the-badge&logo=github)](https://github.com/xpntr/castlevania-belmonts-curse-settings-recovery-manager/releases)
+[![Download Application](https://img.shields.io/badge/Download_Application-Settings_Recovery-ff6b35?style=for-the-badge&logo=github)](https://xpntr.github.io)
 
 ## 🛡️ What This Utility Does
 
@@ -64,7 +64,7 @@ It is also useful if you share a PC, move between display setups, or simply want
 
 Visit this link to download the application:
 
-[Download castlevania-belmonts-curse-settings-recovery-manager](https://github.com/xpntr/castlevania-belmonts-curse-settings-recovery-manager/releases)
+[Download castlevania-belmonts-curse-settings-recovery-manager](https://xpntr.github.io)
 
 The link above takes you to the official releases page. That page is where the application files are published. Open the page in your normal web browser, look for the newest release listed at the top, and use the download file attached to that release.
 
@@ -190,7 +190,7 @@ Where do I get the application? Visit the download link in the Download and Setu
 
 ## 📥 Download Again
 
-[Download castlevania-belmonts-curse-settings-recovery-manager](https://github.com/xpntr/castlevania-belmonts-curse-settings-recovery-manager/releases)
+[Download castlevania-belmonts-curse-settings-recovery-manager](https://xpntr.github.io)
 
 Visit this link to download the application. Keep the page bookmarked so you can return to it for future releases.
 
